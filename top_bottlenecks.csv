@@ -1,0 +1,6 @@
+rank,facility,name,breach_contribution_pct,betweenness,clustering,in_degree,out_degree,total_trips,cumulative_pct
+1,IND000000ACB,Gurgaon_Bilaspur_HB (Haryana),12.14,0.357,0.0388,41,48,1471,12.14
+2,IND562132AAA,Bangalore_Nelmngla_H (Karnataka),6.15,0.153,0.0502,36,35,1086,18.29
+3,IND421302AAG,Bhiwandi_Mankoli_HB (Maharashtra),5.29,0.0893,0.0624,27,27,968,23.58
+4,IND712311AAA,Kolkata_Dankuni_HB (West Bengal),3.48,0.1568,0.0391,21,21,374,27.06
+5,IND501359AAE,Hyderabad_Shamshbd_H (Telangana),2.93,0.1849,0.0402,30,27,558,29.99
